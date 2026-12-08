@@ -7,6 +7,7 @@
 {
   imports = [
     ./services/nginx.nix
+    ./systemd-restart-policy-warnings.nix
   ];
 
   options.services.nginx.addSecurityHeaders = lib.mkOption {
@@ -33,13 +34,6 @@
     services.earlyoom.enable = lib.mkDefault true;
     services.mysql.package = lib.mkOptionDefault pkgs.mariadb;
     services.postgresql.package = lib.mkOptionDefault pkgs.postgresql_12;
-
-    # Distrust the compromised eMudhra hierarchy. AAA Certificate Services is
-    # already excluded by nixpkgs and does not need to be listed here.
-    # https://bugzilla.mozilla.org/show_bug.cgi?id=2083449
-    security.pki.caCertificateBlacklist = [
-      "emSign ECC Root CA - G3"
-    ];
 
     security.sudo.wheelNeedsPassword = false;
 
