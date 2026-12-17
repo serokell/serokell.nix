@@ -91,4 +91,8 @@
   denisoley = [
     "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICPx+/NJcPNnvS1/kfQ8GjyBc2X2iFqBP/NxltA05f6V Denis"
   ];
+  # Leonid Vasilev
+  dk318 = [
+    "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIN+DDuXPnlAxus0HLwZ71VMvJLZQ0NPjUX9AivZxjeEL leonid.vasilev@serokell.io"
+  ];
 }
